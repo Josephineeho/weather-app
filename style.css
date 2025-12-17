@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #081c34, #0b2447);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    width: 360px;
+    text-align: center;
+}
+h1 {
+    margin-bottom: 20px;
+}
+.search-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+button {
+    padding: 10px 15px;
+    background: #4e9eff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background: #3a7bd5;
+    color: #333;
+}
+.card {
+    margin: 20px;
+    padding: 20px;
+    background: rgb(255, 255, 255, 0.15);
+    border-radius: 12px;
+}
+.hidden {
+    display: none;
+}
+#icon {
+    width: 120px;
+}
+.details {
+    margin-top: 12px;
+    font-size: 14px;
+}
+.message {
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.8;
+
+}
+
+SOFT SKILLS
